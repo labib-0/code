@@ -24,3 +24,6 @@ dp[i][j] = dp[i][j-1];
 }
 }
 }
+printf("LCS Length = %d", dp[m][n]);
+return 0;
+}
